@@ -282,17 +282,61 @@ h2.title{font-size:clamp(1.7rem,3.4vw,2.5rem);color:var(--navy);margin:10px 0 16
 @media(max-width:920px){
   .nav{display:none}
   .menu-toggle{display:block}
-  .hero-inner{grid-template-columns:1fr;padding:64px 0 60px;gap:40px}
-  .hero-badges{grid-template-columns:1fr 1fr}
+  .hero-inner{grid-template-columns:1fr;padding:48px 0 50px;gap:32px}
+  .hero-metrics{max-width:100%}
+  .hero-metrics .m{padding:0 14px}
+  .hero-metrics .m b{font-size:1.4rem}
+  .hero-side .shot{min-height:260px}
   .contact-grid{grid-template-columns:1fr}
-  .footer .container{grid-template-columns:1fr 1fr}
+  .footer .container{grid-template-columns:1fr 1fr;gap:24px}
   .grid-row-f{grid-template-columns:1fr}
   .split .inner{grid-template-columns:1fr}
+  .page-hero .container{padding:44px 0}
+  .page-hero h1{font-size:1.7rem}
+  .card{padding:22px}
+  .section{padding:48px 0}
+  .grid-2-f{grid-template-columns:1fr}
+  .contact-info .card{margin-bottom:14px}
+  .topbar .container{flex-direction:column;text-align:center;gap:6px}
+  .topbar-left,.topbar-right{flex-wrap:wrap;justify-content:center;gap:10px}
+  .header .container{height:70px}
+  .brand img{height:40px}
+  .brand .tag{font-size:1.2rem}
+  .stats .container{grid-template-columns:1fr 1fr}
+  table{font-size:.8rem !important}
+  table th,table td{padding:8px 10px !important}
 }
 @media(max-width:540px){
-  .hero .lead-points{grid-template-columns:1fr}
-  .footer .container{grid-template-columns:1fr}
+  .hero .lead-points{grid-template-columns:1fr;gap:8px}
+  .hero-metrics{margin-top:28px;gap:0}
+  .hero-metrics .m{padding:0 10px}
+  .hero-metrics .m:first-child{padding-left:0}
+  .hero-metrics .m b{font-size:1.2rem}
+  .hero-metrics .m small{font-size:.65rem;letter-spacing:.06em}
   .hero-actions .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+  .footer .container{grid-template-columns:1fr}
+  .footer-bottom .container{flex-direction:column;text-align:center}
+  .hero h1{font-size:1.8rem}
+  .hero .lede{font-size:.95rem}
+  .hero .kicker{font-size:.72rem}
+  .brand small{display:none}
+  .brand img{height:34px}
+  .brand .tag{font-size:1.05rem}
+  .header .container{height:62px}
+  .section{padding:36px 0}
+  .service-card{padding:22px 18px}
+  .service-card .num{font-size:1.8rem;top:14px;right:14px}
+  .cta-band .container{flex-direction:column;text-align:center}
+  .whatsapp-float{bottom:18px;right:16px;width:48px;height:48px;font-size:1.4rem}
+  .fleet-card{padding:18px}
+  .fleet-card img,.card>img{height:200px !important}
+  .fleet-types .type{font-size:.75rem;padding:4px 10px}
+  .cert-card .badge{width:58px;height:58px;font-size:1.4rem}
+  .timeline{padding-left:20px}
+  .hero-side .shot{min-height:220px}
+  .hero-side .shot .cap{left:14px;bottom:10px}
+  .hero-side .shot .cap b{font-size:.95rem}
 }
 
 /* reveal on scroll */
