@@ -1,0 +1,12 @@
+{
+  "name": "sos-tech",
+  "version": "1.0.0",
+  "description": "SOS Tech - Aircraft Line Maintenance MRO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
