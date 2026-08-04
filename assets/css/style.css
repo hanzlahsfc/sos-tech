@@ -282,7 +282,7 @@ h2.title{font-size:clamp(1.7rem,3.4vw,2.5rem);color:var(--navy);margin:10px 0 16
 @media(max-width:920px){
   .nav{display:none}
   .menu-toggle{display:block}
-  .hero-inner{grid-template-columns:1fr;padding:48px 0 50px;gap:32px}
+  .hero-inner{grid-template-columns:1fr;padding:48px 20px 50px;gap:32px}
   .hero-metrics{max-width:100%}
   .hero-metrics .m{padding:0 14px}
   .hero-metrics .m b{font-size:1.4rem}
