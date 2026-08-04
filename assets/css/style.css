@@ -260,7 +260,7 @@ h2.title{font-size:clamp(1.7rem,3.4vw,2.5rem);color:var(--navy);margin:10px 0 16
 .footer{background:var(--navy-deep);color:#aab2d8;padding:64px 0 24px}
 .footer .container{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}
 .footer h4{color:#fff;font-family:'Inter';font-size:1rem;letter-spacing:.02em;margin-bottom:16px;font-weight:700}
-.footer p{font-size:.9rem}
+.footer p{font-size:.9rem;text-align:justify}
 .footer a{font-size:.9rem;display:block;margin-bottom:9px;transition:.2s}
 .footer a:hover{color:var(--blue)}
 .footer .brand{margin-bottom:16px}
